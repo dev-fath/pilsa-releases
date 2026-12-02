@@ -95,6 +95,12 @@
   .wide p { margin: 0 auto; max-width: 30em; color: var(--ink-soft); }
   .wide figure { margin: 20px auto 0; max-width: 600px; }
 
+  .join { max-width: 36em; margin: 0 auto; padding: 72px 0 0; }
+  .join h2 { font-size: 27px; line-height: 1.4; margin: 0 0 18px; font-weight: 700; }
+  .join h2::after { content: ""; display: block; width: 30px; height: 3px; border-radius: 2px; background: var(--seal); margin-top: 14px; }
+  .join ol { list-style: none; margin: 0; padding: 0; }
+  .join li { margin: 0 0 18px; }
+  .join .url { font-size: 15px; overflow-wrap: anywhere; }
   .closing { text-align: center; padding: 96px 0 24px; }
   .closing .hand { font-size: 46px; margin: 0 0 26px; }
 
@@ -120,6 +126,8 @@
     .feat h2, .pair h2, .wide h2 { font-size: 32px; }
     .pair { grid-template-columns: 1fr 1fr; gap: 64px; padding: 104px 40px 0; }
     .wide { padding: 104px 0 0; }
+    .join { padding: 104px 0 0; }
+    .join h2 { font-size: 32px; }
     .closing { padding: 128px 0 24px; }
     .closing .hand { font-size: 60px; }
   }
@@ -136,7 +144,7 @@
       <div class="get">
         <a class="btn" href="https://play.google.com/store/apps/details?id=io.github.devfath.pilsa">Google Play 에서 받기</a>
         <p class="beta">지금은 비공개 테스트 중이에요.</p>
-        <a class="btn btn-line" href="https://groups.google.com/g/pilsa-tester" target="_blank" rel="noopener">테스터 신청하기</a>
+        <a class="btn btn-line" href="#join">테스터 신청하기</a>
         <p class="how">① 구글 계정으로 로그인한 뒤 그룹에 가입하면 신청 끝<br>② 며칠 안에 Play 에서 설치할 수 있어요<span class="nw">(안드로이드 · 구글 계정 필요)</span></p>
       </div>
       <p class="facts">무료 · 광고 없음 · 회원가입 없음 · 안드로이드</p>
@@ -215,6 +223,17 @@
     <p>태블릿과 폴더블에서는 펼친 책처럼 두 쪽으로 보여요.</p>
     <figure><img src="img/play-tablet-1.webp" width="1220" height="950" loading="lazy"
       alt="펼친 태블릿 화면 — 왼쪽 쪽에 만년필과 출처, 오른쪽 쪽에 이장희 「봄은 고양이로다」 한 줄"></figure>
+  </section>
+
+  <section class="join" id="join">
+    <h2>「필사」 비공개 테스트 참여 방법</h2>
+    <ol>
+      <li>0) 먼저 테스터 그룹에 가입해 주세요(구글 계정으로 로그인 후 가입)<br><a class="url" href="https://groups.google.com/g/pilsa-tester" target="_blank" rel="noopener">https://groups.google.com/<wbr>g/<wbr>pilsa-tester</a></li>
+      <li>1) 이 링크를 열어 「테스터 되기」를 눌러 주세요<br><a class="url" href="https://play.google.com/apps/testing/io.github.devfath.pilsa" target="_blank" rel="noopener">https://play.google.com/<wbr>apps/<wbr>testing/<wbr>io.github.devfath.pilsa</a></li>
+      <li>2) 그다음 아래 Play 스토어에서 설치하면 끝입니다.<br><a class="url" href="https://play.google.com/store/apps/details?id=io.github.devfath.pilsa" target="_blank" rel="noopener">https://play.google.com/<wbr>store/<wbr>apps/<wbr>details<wbr>?id=io.github.devfath.pilsa</a></li>
+      <li>3) 2주 동안 지우지만 말고 생각날 때 열어 봐 주세요. 불편한 점이나 바라는 점은 그룹 가입 때 받은 메일에 답장으로 알려 주시면 다음 버전에 반영할게요.</li>
+    </ol>
+    <p class="note">※ 안드로이드 폰에서, 그룹에 가입한 구글 계정으로 Play 스토어에 로그인돼 있어야 해요.</p>
   </section>
 
   <section class="closing">
